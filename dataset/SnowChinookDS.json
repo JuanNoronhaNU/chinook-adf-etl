@@ -1,0 +1,33 @@
+{
+	"name": "SnowChinookDS",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "snow_chinook_ls",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"schema_name": {
+				"type": "string",
+				"defaultValue": "DW"
+			},
+			"table_name": {
+				"type": "string",
+				"defaultValue": "CUSTOMER_DIM"
+			}
+		},
+		"annotations": [],
+		"type": "SnowflakeV2Table",
+		"schema": [],
+		"typeProperties": {
+			"schema": {
+				"value": "@dataset().schema_name",
+				"type": "Expression"
+			},
+			"table": {
+				"value": "@dataset().table_name",
+				"type": "Expression"
+			}
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

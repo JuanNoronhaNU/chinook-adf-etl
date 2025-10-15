@@ -1,0 +1,9 @@
+{
+	"name": "juandamg7370",
+	"location": "northcentralus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "59cb8607-367a-46b0-9ab7-b1f6d0b4ab94",
+		"tenantId": "a8eec281-aaa3-4dae-ac9b-9a398b9215e7"
+	}
+}
